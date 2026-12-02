@@ -1,0 +1,7 @@
+/build/
+/dist/
+/release/
+*.exe
+__pycache__/
+.venv/
+.idea/
