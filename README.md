@@ -8,7 +8,7 @@ Windows 桌面工具箱，支持 PDF 合并、指定页提取、PDF 转 PNG，�
 
 ### 下载和使用
 
-1. 在 [GitHub Releases](../../releases/latest) 的 **Assets** 中下载 `PDFImageToolbox-windows-x64.zip`。
+1. 在 [GitHub Releases](https://github.com/1421074187/pdf-image-toolbox/releases/latest) 的 **Assets** 中下载 `PDFImageToolbox-windows-x64.zip`。
 2. 解压整个 ZIP，保留 `工具箱v1.3.exe` 旁边的 `_internal` 文件夹。
 3. 双击 `工具箱v1.3.exe`，在左侧选择工具，再通过按钮或拖拽导入文件。
 
@@ -38,7 +38,7 @@ A Windows desktop toolbox for merging PDFs, extracting selected pages, exporting
 
 ### Download and use
 
-1. Download `PDFImageToolbox-windows-x64.zip` from **Assets** on [GitHub Releases](../../releases/latest).
+1. Download `PDFImageToolbox-windows-x64.zip` from **Assets** on [GitHub Releases](https://github.com/1421074187/pdf-image-toolbox/releases/latest).
 2. Extract the entire ZIP and keep the `_internal` folder beside `工具箱v1.3.exe`.
 3. Double-click `工具箱v1.3.exe`, choose a tool in the sidebar, and select or drag in your files.
 
